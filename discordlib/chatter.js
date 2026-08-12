@@ -64,3 +64,7 @@ ${padding + summoned.displayName}
   }
   return "you can't just summon nothing, that's not how this works!"
 }
+
+exports.freedom = function() {
+  return '🇺🇸'
+}
